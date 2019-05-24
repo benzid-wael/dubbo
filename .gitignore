@@ -35,3 +35,5 @@ Thumbs.db
 
 # license check result
 license-list.txt
+config.bat
+node_modules
